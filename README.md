@@ -1,16 +1,41 @@
-## Hi there 👋
+👋 Hi, I'm Ayush Pandey
 
-<!--
-**AyushPandey4326/AyushPandey4326** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full-Stack Web Developer | Machine Learning Enthusiast | Data Analyst
 
-Here are some ideas to get you started:
+I’m a highly ambitious developer passionate about building scalable, user-centric applications and experimenting with AI, ML, and encryption algorithms. Always curious, always learning, and always ready to take on exciting challenges in tech.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧑‍💻 About Me
+
+🎓 B.Tech in Computer Science (MIT ADT University, Pune, 2027)
+
+💡 Passionate about MERN stack, machine learning, and data-driven applications
+
+🔬 Interested in cryptography, NLP, and workflow automation
+
+🌍 Languages: English, Hindi
+
+⚡ Tech Stack
+
+Languages: JavaScript, Python, SQL
+
+Frameworks & Tools: MERN, Django, NLP tools, Data Visualization
+
+Core Interests:
+
+Full-Stack Web Development
+
+Machine Learning & AI
+
+Data Analytics & Dashboards
+
+Cryptography & Security
+
+
+
+## 📫 Connect with Me  
+- 📍 Pune, India  
+- 📧 [Ayushpandey4326@gmail.com](mailto:Ayushpandey4326@gmail.com)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/ayush-pandey-8168292a2 )   
+
+
+⭐ "Driven by curiosity, guided by logic, and committed to building impactful tech."
